@@ -1,0 +1,532 @@
+{
+  "scope": "Alamitos Bay to San Clemente; within 1 mile; 0–200 ft",
+  "windows": [
+    "Deep night",
+    "Predawn",
+    "Morning",
+    "Late morning",
+    "Midday",
+    "Afternoon",
+    "Dusk",
+    "Early night"
+  ],
+  "seasons": [
+    "Winter",
+    "Spring",
+    "Summer",
+    "Fall"
+  ],
+  "ratings": [
+    "Low",
+    "Fair",
+    "Good",
+    "Prime"
+  ],
+  "method": "Qualitative heuristic; minimum of seasonal availability and activity. Not catch probability or legal clearance.",
+  "species": [
+    {
+      "name": "Yellowtail",
+      "activity": [
+        0,
+        1,
+        3,
+        3,
+        3,
+        2,
+        1,
+        0
+      ],
+      "season": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "technique": "Trolling / surface or yo-yo iron",
+      "gear": "PCH Custom + Komodo 364; X-Rap Magnum"
+    },
+    {
+      "name": "Bonito",
+      "activity": [
+        0,
+        1,
+        3,
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "season": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "technique": "Fast casting / trolling",
+      "gear": "PCH Inshore + Komodo 371; Kastmaster"
+    },
+    {
+      "name": "Barracuda",
+      "activity": [
+        0,
+        1,
+        3,
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "season": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "technique": "Casting / trolling",
+      "gear": "PCH Inshore; X-Rap"
+    },
+    {
+      "name": "Pacific mackerel",
+      "activity": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "season": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "technique": "Sabiki",
+      "gear": "Sabiki rod"
+    },
+    {
+      "name": "Jack mackerel",
+      "activity": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Sabiki",
+      "gear": "Sabiki rod"
+    },
+    {
+      "name": "Sardine / anchovy",
+      "activity": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Small sabiki",
+      "gear": "Sabiki rod"
+    },
+    {
+      "name": "Market squid",
+      "activity": [
+        3,
+        3,
+        1,
+        0,
+        0,
+        1,
+        3,
+        3
+      ],
+      "season": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "technique": "Squid jig",
+      "gear": "Aird Coastal"
+    },
+    {
+      "name": "White seabass",
+      "activity": [
+        3,
+        3,
+        3,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "season": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "technique": "Squid / live bait",
+      "gear": "PCH Inshore"
+    },
+    {
+      "name": "Calico bass",
+      "activity": [
+        1,
+        2,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "season": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "technique": "Kelp edge casting",
+      "gear": "PCH Inshore; Squidtrex"
+    },
+    {
+      "name": "Sand bass",
+      "activity": [
+        3,
+        3,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "season": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "technique": "Bottom bait",
+      "gear": "PCH Custom; squid"
+    },
+    {
+      "name": "Spotted sand bass",
+      "activity": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Protected bay casting",
+      "gear": "Aird Coastal"
+    },
+    {
+      "name": "Halibut",
+      "activity": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "season": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "technique": "Sandy bottom drift",
+      "gear": "PCH Inshore; smelt"
+    },
+    {
+      "name": "Rockfish",
+      "activity": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Vertical jig",
+      "gear": "PCH Custom; metal jig"
+    },
+    {
+      "name": "Lingcod",
+      "activity": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Vertical jig",
+      "gear": "PCH Custom; metal jig"
+    },
+    {
+      "name": "Cabezon",
+      "activity": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1,
+        1
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Bottom bait",
+      "gear": "PCH Custom; squid"
+    },
+    {
+      "name": "Sheephead",
+      "activity": [
+        0,
+        0,
+        2,
+        3,
+        3,
+        2,
+        0,
+        0
+      ],
+      "season": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "technique": "Bottom bait",
+      "gear": "Aird Coastal; shrimp"
+    },
+    {
+      "name": "Ocean whitefish",
+      "activity": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1,
+        0
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Bottom bait",
+      "gear": "PCH Custom; squid"
+    },
+    {
+      "name": "Sculpin",
+      "activity": [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Bottom bait",
+      "gear": "PCH Custom; squid"
+    },
+    {
+      "name": "Sanddab",
+      "activity": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Small bait hooks",
+      "gear": "Aird Coastal"
+    },
+    {
+      "name": "White croaker / queenfish",
+      "activity": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "season": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "technique": "Small bait hooks",
+      "gear": "Aird Coastal"
+    },
+    {
+      "name": "Yellowfin / spotfin croaker",
+      "activity": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "season": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "technique": "Shrimp / mussel",
+      "gear": "Aird Coastal"
+    },
+    {
+      "name": "Surfperch / corbina",
+      "activity": [
+        1,
+        2,
+        3,
+        2,
+        2,
+        3,
+        2,
+        1
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Shallow sand bait; avoid surf",
+      "gear": "Aird Coastal"
+    },
+    {
+      "name": "Opaleye / halfmoon",
+      "activity": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1,
+        0
+      ],
+      "season": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "technique": "Small bait hooks",
+      "gear": "Aird Coastal"
+    },
+    {
+      "name": "Bat ray / leopard shark",
+      "activity": [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "season": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "technique": "Bottom bait",
+      "gear": "PCH Custom; squid"
+    }
+  ]
+}
