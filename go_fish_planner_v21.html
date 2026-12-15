@@ -36,6 +36,7 @@ function enhance(w,d){
   `;
   d.head.appendChild(style);
 
+  if(!$('speciesActivityLink')){const link=d.createElement('a');link.id='speciesActivityLink';link.href='species-activity.html';link.target='_top';link.textContent='Species Activity Guide ↗';link.style.cssText='display:block;padding:8px 16px;background:#e3f3eb;color:#175b40;font-weight:700;text-align:center';d.body.prepend(link);}
   installOutlook(w,d,$);
   installCoach(w,d,$);
 }
